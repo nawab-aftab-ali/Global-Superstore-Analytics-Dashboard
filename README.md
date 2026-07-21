@@ -10,7 +10,7 @@ This project is an interactive Power BI dashboard built using the Global Superst
 
 ### Executive Sales Dashboard
 
-![Executive Sales Dashboard]()
+![Executive Sales Dashboard](https://github.com/nawab-aftab-ali/Global-Superstore-Analytics-Dashboard/blob/main/Global%20Superstore%20Executive%20Sales%20Dashboard.png?raw=true)
 
 ### Customer & Sales Analytics Dashboard
 
