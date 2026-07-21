@@ -8,8 +8,17 @@ This project is an interactive Power BI dashboard built using the Global Superst
 
 ## 📷 Dashboard Preview
 
-Dashboard screenshots are included in this repository.
+### Executive Sales Dashboard
 
+![Executive Sales Dashboard](IMAGE_URL_1)
+
+### Customer & Sales Analytics Dashboard
+
+![Customer & Sales Analytics Dashboard]()
+
+### Business Insights & Strategic Recommendations
+
+![ Business Insights & Strategic Recommendations]()
 ---
 
 ## 🚀 Key Features
