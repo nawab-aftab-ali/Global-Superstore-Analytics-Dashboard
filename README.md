@@ -14,7 +14,7 @@ This project is an interactive Power BI dashboard built using the Global Superst
 
 ### Customer & Sales Analytics Dashboard
 
-![Customer & Sales Analytics Dashboard]()
+![Customer & Sales Analytics Dashboard](https://github.com/nawab-aftab-ali/Global-Superstore-Analytics-Dashboard/blob/main/Customer%20&%20Product%20Analytics%20Dashboard.png?raw=true)
 
 ### Business Insights & Strategic Recommendations
 
