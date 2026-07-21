@@ -18,7 +18,7 @@ This project is an interactive Power BI dashboard built using the Global Superst
 
 ### Business Insights & Strategic Recommendations
 
-![Business Insights & Strategic Recommendations]()
+![Business Insights & Strategic Recommendations](https://github.com/nawab-aftab-ali/Global-Superstore-Analytics-Dashboard/blob/main/Business%20Insights%20&%20Strategic%20Recommendations.png?raw=true)
 
 ---
 
